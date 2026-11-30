@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Client</title>
+    <script src="/script.js"></script> 
+</head>
+<body>
+    <h1>Prediction Client</h1>
+    <form id="featureForm" onsubmit="submitFeatures(event)">
+        <label>Budget: <input type="number" id="budget" step="0.01" required></label><br>
+        <label>Genres: <input type="text" id="genres" required></label><br>
+        <label>Spoken Languages: <input type="text" id="spoken_languages" required></label><br>
+        <label>Popularity: <input type="number" id="popularity" step="0.01" required></label><br>
+        <label>Production Countries: <input type="text" id="production_countries" required></label><br>
+        <label>Production Companies Number: <input type="number" id="production_companies_number" required></label><br>
+        <label>Spoken Languages Number: <input type="number" id="spoken_languages_number" required></label><br>
+        <label>Production Countries Number: <input type="number" id="production_countries_number" required></label><br>
+        <label>Release Date: <input type="text" id="release_date" step="0.01" required></label><br>
+        <label>Revenue: <input type="number" id="revenue" step="0.01" required></label><br>
+        <label>Status: <input type="text" id="status" required></label><br>
+        <label>Runtime: <input type="number" id="runtime" step="0.01" required></label><br>
+        <label>Vote Count: <input type="number" id="vote_count" required></label><br>
+        <button type="submit">Submit</button>
+    </form>
+    <p id="result"></p>
+</body>
+</html>
