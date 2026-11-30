@@ -4,6 +4,9 @@ A multi-phase machine learning project that predicts a movie's rating category (
 
 ## Phases
 
+### Phase 2
+- `phase2/Phase2.ipynb` and `phase2/Project Phase 2 Report.pdf`: the Phase 2 notebook and written report
+
 ### Data preparation and modelling (notebooks in the repo root)
 - `Project.ipynb`, `Project (1).ipynb`: exploration and first models
 - `final.ipynb`: the final pipeline
@@ -20,10 +23,21 @@ A multi-phase machine learning project that predicts a movie's rating category (
 - `server/server/server.py`: Flask API with a `POST /predict` endpoint that takes 13 raw features, applies the same scaling and encoding (`scale.py`) and returns the model's prediction
 - `client/client/`: Flask app serving a web page (`index.html`, `script.js`) that sends movie details to the API
 - `Phase 5.pdf`: written report
+- `Video.mp4`: demo video of the web app
 
 ## Data
 
-The datasets are not in this repo (`moviess.csv` is semicolon-separated; `combined_dataset.csv` is the preprocessed version, about 250 MB). Place them next to the notebooks to re-run them.
+The datasets are in `data/`, gzipped because GitHub rejects files over 100 MB:
+
+- `data/moviess.csv.gz`: the raw movie metadata (semicolon-separated, about 134 MB uncompressed)
+- `data/combined_dataset.csv.gz`: the preprocessed, encoded dataset (about 250 MB uncompressed)
+
+The notebooks read plain `.csv` files next to them, so unzip them first (PowerShell or any shell with `gunzip`):
+
+```bash
+gunzip -k data/moviess.csv.gz data/combined_dataset.csv.gz
+mv data/*.csv .
+```
 
 ## Run the web app
 
